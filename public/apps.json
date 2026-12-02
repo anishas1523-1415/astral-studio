@@ -8,6 +8,13 @@
       "icon": "/icons/aurasynq.png",
       "versions": [
         {
+          "version": "1.0.8",
+          "date": "2026-12-02",
+          "size": "6.3 MB",
+          "notes": "Afterglow: your year in music as an animated story, with your songs playing, artist photos, and every screen saved as an image or the whole story as a video. Up Next loop (once, twice, on repeat) and drag to reorder. Lyrics that light up word by word, with Tamil and Hindi readings. Pick your languages and artists for better recommendations, and a new Search page with posters and artist photos.",
+          "url": "https://github.com/anishas1523-1415/astral-studio/releases/download/aurasynq-v1.0.8/AuraSynq-1.0.8.apk"
+        },
+        {
           "version": "1.0.4",
           "date": "2026-11-12",
           "size": "6.2 MB",
